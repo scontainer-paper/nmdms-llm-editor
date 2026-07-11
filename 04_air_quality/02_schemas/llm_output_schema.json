@@ -1,0 +1,243 @@
+{
+  "name": "UCI Air Quality",
+  "description": "Quick smoke-test case using the official UCI AirQualityUCI.xlsx workbook. Domain: environmental chemistry, chemical sensor measurements.",
+  "fields": [
+    {
+      "id": "eJv3AuRv",
+      "name": "C6H6(GT)",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_F"
+      ],
+      "children": []
+    },
+    {
+      "id": "B0jHEQ3K",
+      "name": "PT08.S5(O3)",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_L"
+      ],
+      "children": []
+    },
+    {
+      "id": "pDBvRVSk",
+      "name": "DateTime",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "RbyVGiJs",
+          "name": "Date",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_A"
+          ],
+          "children": []
+        },
+        {
+          "id": "Cznpc6Te",
+          "name": "Time",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_B"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "YUpo4LzW",
+      "name": "CO Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "uaivv9Z7",
+          "name": "CO(GT)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_C"
+          ],
+          "children": []
+        },
+        {
+          "id": "OhKlg396",
+          "name": "PT08.S1(CO)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_D"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "RL4jDrfp",
+      "name": "NMHC Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "HJd7uemO",
+          "name": "NMHC(GT)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_E"
+          ],
+          "children": []
+        },
+        {
+          "id": "iRwMDbNE",
+          "name": "PT08.S2(NMHC)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_G"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "fNWZN6lV",
+      "name": "NOx Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "s9fP82Qe",
+          "name": "NOx(GT)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_H"
+          ],
+          "children": []
+        },
+        {
+          "id": "i14Tw6Pc",
+          "name": "PT08.S3(NOx)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_I"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "V1SkBAyk",
+      "name": "NO2 Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "vyDySJLd",
+          "name": "NO2(GT)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_J"
+          ],
+          "children": []
+        },
+        {
+          "id": "ONe5yC6q",
+          "name": "PT08.S4(NO2)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_K"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "AyEhT6b4",
+      "name": "Environmental Conditions",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "AoZGyEXP",
+          "name": "T",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "C"
+          },
+          "source_refs": [
+            "col_M"
+          ],
+          "children": []
+        },
+        {
+          "id": "eTTQBbrd",
+          "name": "RH",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "%"
+          },
+          "source_refs": [
+            "col_N"
+          ],
+          "children": []
+        },
+        {
+          "id": "2CCL8oET",
+          "name": "AH",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "g/m3"
+          },
+          "source_refs": [
+            "col_O"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

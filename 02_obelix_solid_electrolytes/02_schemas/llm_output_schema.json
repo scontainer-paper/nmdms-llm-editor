@@ -1,0 +1,394 @@
+{
+  "name": "OBELiX: An Experimental Ionic Conductivity Dataset",
+  "description": "Blank-schema construction case for OBELiX solid-state electrolyte records. The official README field descriptions are retained only as reference material for expert review and are not included in the workbook input. Source dataset: https://github.com/NRC-Mila/OBELiX. Paper: https://arxiv.org/abs/2502.14234. License: CC-BY-4.0. Domain: materials science, lithium solid-state electrolytes, ionic conductivity, crystal structure.",
+  "fields": [
+    {
+      "id": "YRix282C",
+      "name": "ID",
+      "type": "Str",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_A"
+      ],
+      "children": []
+    },
+    {
+      "id": "q0E8RrLC",
+      "name": "Ionic conductivity (S cm-1)",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "unit": "Scm-1"
+      },
+      "source_refs": [
+        "col_E"
+      ],
+      "children": []
+    },
+    {
+      "id": "nE6M9tki",
+      "name": "IC (Total)",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_F"
+      ],
+      "children": []
+    },
+    {
+      "id": "EkgX6CX6",
+      "name": "IC (Bulk)",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_G"
+      ],
+      "children": []
+    },
+    {
+      "id": "5qbhyn8v",
+      "name": "Family",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_P"
+      ],
+      "children": []
+    },
+    {
+      "id": "2ey6OX8J",
+      "name": "Checked",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "choice": [
+          0,
+          1
+        ]
+      },
+      "source_refs": [
+        "col_R"
+      ],
+      "children": []
+    },
+    {
+      "id": "bk4nNyAN",
+      "name": "note",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_W"
+      ],
+      "children": []
+    },
+    {
+      "id": "hWbeudHr",
+      "name": "Composition",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "WEQv1Vy3",
+          "name": "Reduced Composition",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_B"
+          ],
+          "children": []
+        },
+        {
+          "id": "erF9NiVO",
+          "name": "Z",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_C"
+          ],
+          "children": []
+        },
+        {
+          "id": "xjE7HEsN",
+          "name": "True Composition",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_D"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "gJm26lms",
+      "name": "Crystallography",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "3JqSEVWj",
+          "name": "Space group",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_H"
+          ],
+          "children": []
+        },
+        {
+          "id": "bZjkXKao",
+          "name": "Space group #",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_I"
+          ],
+          "children": []
+        },
+        {
+          "id": "WfSi29Yb",
+          "name": "a",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "Angstrom"
+          },
+          "source_refs": [
+            "col_J"
+          ],
+          "children": []
+        },
+        {
+          "id": "ng4p9VDE",
+          "name": "b",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "Angstrom"
+          },
+          "source_refs": [
+            "col_K"
+          ],
+          "children": []
+        },
+        {
+          "id": "bnBTRuut",
+          "name": "c",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "Angstrom"
+          },
+          "source_refs": [
+            "col_L"
+          ],
+          "children": []
+        },
+        {
+          "id": "UW2K0ndk",
+          "name": "alpha",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "degree"
+          },
+          "source_refs": [
+            "col_M"
+          ],
+          "children": []
+        },
+        {
+          "id": "eUB7KWbx",
+          "name": "beta",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "degree"
+          },
+          "source_refs": [
+            "col_N"
+          ],
+          "children": []
+        },
+        {
+          "id": "KLMlIoSS",
+          "name": "gamma",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "degree"
+          },
+          "source_refs": [
+            "col_O"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "WXB6zJFM",
+      "name": "References",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "qGEocTer",
+          "name": "DOI",
+          "type": "Str",
+          "properties": {
+            "required": true,
+            "multiplicity": true
+          },
+          "source_refs": [
+            "col_Q"
+          ],
+          "children": []
+        },
+        {
+          "id": "SSt9Hz0L",
+          "name": "Ref",
+          "type": "Str",
+          "properties": {
+            "multiplicity": true
+          },
+          "source_refs": [
+            "col_S"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "utNJrQYd",
+      "name": "CIF Information",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "jOIEW8Lp",
+          "name": "Cif ID",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "done",
+              "not available",
+              "available"
+            ]
+          },
+          "source_refs": [
+            "col_T"
+          ],
+          "children": []
+        },
+        {
+          "id": "DdUjBinw",
+          "name": "Cif ref_1",
+          "type": "Str",
+          "properties": {},
+          "source_refs": [
+            "col_U"
+          ],
+          "children": []
+        },
+        {
+          "id": "hayPMWgs",
+          "name": "Cif ref_2",
+          "type": "Str",
+          "properties": {},
+          "source_refs": [
+            "col_V"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "2rqF8Sxr",
+      "name": "Close Match",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "XItKYFz1",
+          "name": "close match",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "Yes"
+            ]
+          },
+          "source_refs": [
+            "col_X"
+          ],
+          "children": []
+        },
+        {
+          "id": "G9FSNOQ8",
+          "name": "close match DOI",
+          "type": "Str",
+          "properties": {},
+          "source_refs": [
+            "col_Y"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "3NpxkCOG",
+      "name": "External IDs",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "2YUATpsn",
+          "name": "ICSD ID",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_Z"
+          ],
+          "children": []
+        },
+        {
+          "id": "5gqEkyAZ",
+          "name": "Laskowski ID",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_AA"
+          ],
+          "children": []
+        },
+        {
+          "id": "NTjg1wY7",
+          "name": "Liion ID",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_AB"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

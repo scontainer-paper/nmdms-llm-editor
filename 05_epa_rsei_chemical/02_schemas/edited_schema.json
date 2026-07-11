@@ -1,0 +1,861 @@
+{
+  "name": "EPA RSEI Chemical Table",
+  "description": "Quick smoke-test case using the EPA RSEI Chemical Table spreadsheet. Domain: environmental chemistry, chemical metadata and toxicity indicators.",
+  "fields": [
+    {
+      "id": "vep8UDbL",
+      "name": "FirstReportingYear",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "T63TzefJ",
+      "name": "ToxicitySource",
+      "type": "Str",
+      "properties": {
+        "multiplicity": true
+      },
+      "children": []
+    },
+    {
+      "id": "i7LqaPkS",
+      "name": "ITW",
+      "type": "Num",
+      "properties": {},
+      "children": []
+    },
+    {
+      "id": "AqOqTJLO",
+      "name": "OTW",
+      "type": "Num",
+      "properties": {},
+      "children": []
+    },
+    {
+      "id": "iSi3bNQU",
+      "name": "IncineratorDRE",
+      "type": "Num",
+      "properties": {
+        "unit": "%"
+      },
+      "children": []
+    },
+    {
+      "id": "bz5HGjGT",
+      "name": "MCL",
+      "type": "Num",
+      "properties": {},
+      "children": []
+    },
+    {
+      "id": "QfBTVRvG",
+      "name": "HPVChallenge",
+      "type": "Num",
+      "properties": {},
+      "children": []
+    },
+    {
+      "id": "fjj5MT96",
+      "name": "ChemicalIdentifiers",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "38qnl0NQ",
+          "name": "CASNumber",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "0DGxrLgX",
+          "name": "CASStandard",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "yfle3qDU",
+          "name": "ChemicalNumber",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "wuN47ojG",
+          "name": "TRIChemID",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "bvBY93j0",
+          "name": "MetalCombinedChemNum",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "1VRQ2rKP",
+          "name": "SortCAS",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "IlGDO570",
+          "name": "SortNameKey",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "nhS2hfTM",
+          "name": "Chemical",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "TxTOQQA1",
+      "name": "RfCParameters",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "9Qsz80Wq",
+          "name": "RfCInhale",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "TV05Igcw",
+          "name": "RfCUF",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "nFW6YesH",
+          "name": "RfCMF",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "ZOJEqHjt",
+          "name": "RfCConf",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "OXP6ODFJ",
+          "name": "RfCSource",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "RPXPHA50",
+          "name": "RfCListingDate",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "fPznMczo",
+          "name": "RfCToxWeight",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "3djltrcD",
+      "name": "RfDParameters",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "wkt0GOfb",
+          "name": "RFDOral",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "Fg7950xm",
+          "name": "RfDUF",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "y3JQP7HV",
+          "name": "RfDMF",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "Uq75htwl",
+          "name": "RfDConf",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "wk7X6b8u",
+          "name": "RfDListingDate",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "GkzYnu39",
+          "name": "RfDSource",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "NYiTz5YE",
+          "name": "RfDToxWeight",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "O5g4CprX",
+      "name": "UnitRiskParameters",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "Dd8y8J2W",
+          "name": "UnitRiskInhale",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "gg75vtXR",
+          "name": "UnitRiskListingDate",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "PTjiIMiH",
+          "name": "UnitRiskSource",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "QDr7Hb18",
+          "name": "IURToxWeight",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "2tvxJsmk",
+      "name": "QStarParameters",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "0kPueCLD",
+          "name": "QSTAROral",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "bsQqmozg",
+          "name": "QStarListingDate",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "A4tUPH12",
+          "name": "QStarSource",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "lXgAE8I9",
+          "name": "OSFToxWeight",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "42EYcStV",
+      "name": "WOEParameters",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "OatrtYdb",
+          "name": "WOE",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "A",
+              "B",
+              "B1",
+              "B2",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "GYP50nDq",
+          "name": "WOEListingDate",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "myHXBTaf",
+          "name": "WOESource",
+          "type": "Str",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "qDr2lOvZ",
+      "name": "ToxicityClassification",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "NzIVPnRT",
+          "name": "ToxicityClassOral",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "Cancer",
+              "Cancer*",
+              "Non-cancer",
+              "Non-cancer*",
+              "n/a"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "2ldj4tin",
+          "name": "ToxicityClassInhale",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "Cancer",
+              "Cancer*",
+              "Non-cancer",
+              "Non-cancer*",
+              "n/a"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "spcxW40v",
+          "name": "ToxicityCategory",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "Carcinogen",
+              "Mixed",
+              "Non-carcinogen",
+              "Noncarcinogen"
+            ]
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "E0cYD1WM",
+      "name": "EnvironmentalProperties",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "8MZasMJ1",
+          "name": "AirDecay",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "Cfcl8fU5",
+          "name": "Koc",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "D92r3zp9",
+          "name": "H2ODecay",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "rsNb3NeH",
+          "name": "LOGKow",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "rZ6wdr0X",
+          "name": "Kd",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "WQFE7nhc",
+          "name": "WaterSolubility",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "jweWXLip",
+          "name": "BCF",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "RfRVmq6V",
+          "name": "Henrys",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        },
+        {
+          "id": "4YvHxigZ",
+          "name": "MolecularWeight",
+          "type": "Num",
+          "properties": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "rzvLvb5V",
+      "name": "POTWPartitioning",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "ryXhyK7X",
+          "name": "POTWPartitionRemoval",
+          "type": "Num",
+          "properties": {
+            "unit": "%"
+          },
+          "children": []
+        },
+        {
+          "id": "WUgEJsiM",
+          "name": "POTWPartitionSludge",
+          "type": "Num",
+          "properties": {
+            "unit": "%"
+          },
+          "children": []
+        },
+        {
+          "id": "22TN1NXl",
+          "name": "POTWPartitionVolat",
+          "type": "Num",
+          "properties": {
+            "unit": "%"
+          },
+          "children": []
+        },
+        {
+          "id": "O8aT4dDz",
+          "name": "POTWPartitionBiod",
+          "type": "Num",
+          "properties": {
+            "unit": "%"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "hHzNceyC",
+      "name": "RegulatoryFlags",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "NmtUHpEa",
+          "name": "HAPFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "mY9Bv7l6",
+          "name": "RMPFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "03qnfaEu",
+          "name": "PriorityPollutantFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "9PWUZllT",
+          "name": "SDWAFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "AP23UOXw",
+          "name": "CERCLAFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "e2PGCaH6",
+          "name": "OSHACarcinogens",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "wEJ3I4vn",
+          "name": "ExpansionFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "Fuimb7Bq",
+          "name": "HPVFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "btn4KObI",
+          "name": "PBTFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "0fxBihXH",
+      "name": "CoreChemicalFlags",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "7XdxWUDc",
+          "name": "Core88ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "COfovMhJ",
+          "name": "Core95ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "BKNSn38i",
+          "name": "Core98ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "Pgl48pul",
+          "name": "Core00ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "rePYPWYH",
+          "name": "Core01ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "IVArmZzO",
+          "name": "Core11ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "MZL6ef9q",
+          "name": "Core12ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "QJ8VuLYj",
+          "name": "Core14ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "OX0k70z6",
+          "name": "Core15ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "EC9uVhtF",
+          "name": "Core16ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "tkVy3ueE",
+          "name": "Core17ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "C8G10oMB",
+          "name": "Core19ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "PVdX1CId",
+          "name": "Core20ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "haQ8pXVG",
+          "name": "Core21ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "tWUsPheT",
+          "name": "Core22ChemicalFlag",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "false",
+              "true"
+            ],
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

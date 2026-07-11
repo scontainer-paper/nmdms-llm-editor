@@ -1,0 +1,245 @@
+{
+  "name": "Cirrhosis Patient Survival Prediction",
+  "description": "Quick smoke-test case. Domain: health and medicine, liver cirrhosis survival prediction.",
+  "fields": [
+    {
+      "id": "PT6ZcpQq",
+      "name": "ID",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "KD4wAEtf",
+      "name": "N_Days",
+      "type": "Num",
+      "properties": {
+        "unit": "days",
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "UiFpLwFH",
+      "name": "Status",
+      "type": "Str",
+      "properties": {
+        "choice": [
+          "C",
+          "CL",
+          "D"
+        ],
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "nvkWAccH",
+      "name": "Drug",
+      "type": "Str",
+      "properties": {
+        "choice": [
+          "D-penicillamine",
+          "Placebo"
+        ],
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "KmCA7aHn",
+      "name": "Age",
+      "type": "Num",
+      "properties": {
+        "unit": "days",
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "vqpAC2c5",
+      "name": "Sex",
+      "type": "Str",
+      "properties": {
+        "choice": [
+          "F",
+          "M"
+        ],
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "QtNjUyOU",
+      "name": "Stage",
+      "type": "Num",
+      "properties": {
+        "choice": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "qhbE8XQj",
+      "name": "Clinical Signs",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "hSp8Xo2l",
+          "name": "Ascites",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "N",
+              "Y"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "DP0GQcgt",
+          "name": "Hepatomegaly",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "N",
+              "Y"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "ENHgZuKE",
+          "name": "Spiders",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "N",
+              "Y"
+            ],
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "Odkgdomo",
+          "name": "Edema",
+          "type": "Str",
+          "properties": {
+            "choice": [
+              "N",
+              "S",
+              "Y"
+            ],
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "4QtmwjzD",
+      "name": "Lab Results",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "fX1ih7DE",
+          "name": "Bilirubin",
+          "type": "Num",
+          "properties": {
+            "unit": "mg/dL",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "iO81MmV9",
+          "name": "Cholesterol",
+          "type": "Num",
+          "properties": {
+            "unit": "mg/dL"
+          },
+          "children": []
+        },
+        {
+          "id": "BIXj6gkG",
+          "name": "Albumin",
+          "type": "Num",
+          "properties": {
+            "unit": "gm/dL",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "gpgqKRfk",
+          "name": "Copper",
+          "type": "Num",
+          "properties": {
+            "unit": "ug/day"
+          },
+          "children": []
+        },
+        {
+          "id": "0rtDd3ux",
+          "name": "Alk_Phos",
+          "type": "Num",
+          "properties": {
+            "unit": "U/liter",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "h4dWo1Tv",
+          "name": "SGOT",
+          "type": "Num",
+          "properties": {
+            "unit": "U/mL",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "LhkT33Af",
+          "name": "Tryglicerides",
+          "type": "Num",
+          "properties": {
+            "unit": "mg/dL"
+          },
+          "children": []
+        },
+        {
+          "id": "6HzrpQwW",
+          "name": "Platelets",
+          "type": "Num",
+          "properties": {
+            "unit": "mL/1000"
+          },
+          "children": []
+        },
+        {
+          "id": "IHbHbZgl",
+          "name": "Prothrombin",
+          "type": "Num",
+          "properties": {
+            "unit": "seconds",
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

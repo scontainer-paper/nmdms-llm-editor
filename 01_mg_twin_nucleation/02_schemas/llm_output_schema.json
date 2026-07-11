@@ -1,0 +1,455 @@
+{
+  "name": "Dataset used in the publication entitled \"Application of machine learning to assess the influence of microstructure on twin nucleation in Mg alloys\"",
+  "description": "Blank-template construction case for Mg-alloy grain-level microstructure and twin-nucleation features. The official Descriptions.txt is retained only as a reference material for expert review and is not included in the workbook input. Source dataset: https://zenodo.org/records/10225600. DOI: 10.5281/zenodo.10225600. License: CC-BY-4.0. Domain: Mg alloys, EBSD, microstructure, twin nucleation.",
+  "fields": [
+    {
+      "id": "SerOiMPd",
+      "name": "Twinned",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "choice": [
+          0,
+          1
+        ]
+      },
+      "source_refs": [
+        "col_A"
+      ],
+      "children": []
+    },
+    {
+      "id": "FN2uKANs",
+      "name": "Orientation",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "choice": [
+          0
+        ]
+      },
+      "source_refs": [
+        "col_B"
+      ],
+      "children": []
+    },
+    {
+      "id": "NknZyubN",
+      "name": "Strain_level",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_C"
+      ],
+      "children": []
+    },
+    {
+      "id": "n2yRc4F3",
+      "name": "Grain_size",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_D"
+      ],
+      "children": []
+    },
+    {
+      "id": "XbfMV9lk",
+      "name": "Triple_points",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_E"
+      ],
+      "children": []
+    },
+    {
+      "id": "Hkpokv6y",
+      "name": "Near_edge",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "choice": [
+          0,
+          1
+        ]
+      },
+      "source_refs": [
+        "col_F"
+      ],
+      "children": []
+    },
+    {
+      "id": "Oe5uYhQZ",
+      "name": "Neighbor_grain_n",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_P"
+      ],
+      "children": []
+    },
+    {
+      "id": "swjgsoKO",
+      "name": "T_SF",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "32P6R2A0",
+          "name": "T_SF1",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_G"
+          ],
+          "children": []
+        },
+        {
+          "id": "A61ry4FK",
+          "name": "T_SF2",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_H"
+          ],
+          "children": []
+        },
+        {
+          "id": "OeApMzd1",
+          "name": "T_SF3",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_I"
+          ],
+          "children": []
+        },
+        {
+          "id": "XrpV2YPi",
+          "name": "T_SF4",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_J"
+          ],
+          "children": []
+        },
+        {
+          "id": "Oajn0EU1",
+          "name": "T_SF5",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_K"
+          ],
+          "children": []
+        },
+        {
+          "id": "7RRpd7pV",
+          "name": "T_SF6",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_L"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "AcslDvMU",
+      "name": "S_SF",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "8fdqy9Vw",
+          "name": "S_SF1",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_M"
+          ],
+          "children": []
+        },
+        {
+          "id": "VV8hjQx8",
+          "name": "S_SF2",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_N"
+          ],
+          "children": []
+        },
+        {
+          "id": "k19lrtRt",
+          "name": "S_SF3",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_O"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "fSDvTp0b",
+      "name": "B-b_m Statistics",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "EdxPDgrq",
+          "name": "Max_B-b_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_Q"
+          ],
+          "children": []
+        },
+        {
+          "id": "XJZtwCRw",
+          "name": "Min_B-b_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_R"
+          ],
+          "children": []
+        },
+        {
+          "id": "N4fpv4pE",
+          "name": "Mean_B-b_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_S"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "djet6zFd",
+      "name": "B-t_m Statistics",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "cov1yg0u",
+          "name": "Max_B-t_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_T"
+          ],
+          "children": []
+        },
+        {
+          "id": "TdVLyCHj",
+          "name": "Min_B-t_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_U"
+          ],
+          "children": []
+        },
+        {
+          "id": "jTBlx8dq",
+          "name": "Mean_B-t_m",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_V"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "EPDmNuAP",
+      "name": "Gbmisang Statistics",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "80lrhZCE",
+          "name": "Max_Gbmisang",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "deg"
+          },
+          "source_refs": [
+            "col_W"
+          ],
+          "children": []
+        },
+        {
+          "id": "Rp7TjiPj",
+          "name": "Min_Gbmisang",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "deg"
+          },
+          "source_refs": [
+            "col_X"
+          ],
+          "children": []
+        },
+        {
+          "id": "UKzdwFeI",
+          "name": "Mean_Gbmisang",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "deg"
+          },
+          "source_refs": [
+            "col_Y"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "WDy3jX4z",
+      "name": "DeltaGs Statistics",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "a3UQI8BA",
+          "name": "Max_deltaGs",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_Z"
+          ],
+          "children": []
+        },
+        {
+          "id": "3u5KsKyf",
+          "name": "Min_deltaGs",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_AA"
+          ],
+          "children": []
+        },
+        {
+          "id": "oqHuYfkB",
+          "name": "Mean_deltaGs",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_AB"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "673GjS1T",
+      "name": "DeltaBSF Statistics",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "A6tshtVK",
+          "name": "Max_deltaBSF",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_AC"
+          ],
+          "children": []
+        },
+        {
+          "id": "xGgTdUh9",
+          "name": "Min_deltaBSF",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_AD"
+          ],
+          "children": []
+        },
+        {
+          "id": "7iTHHrzk",
+          "name": "Mean_deltaBSF",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_AE"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

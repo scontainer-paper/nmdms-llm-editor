@@ -1,0 +1,197 @@
+{
+  "name": "UCI Air Quality",
+  "description": "Quick smoke-test case using the official UCI AirQualityUCI.xlsx workbook. Domain: environmental chemistry, chemical sensor measurements.",
+  "fields": [
+    {
+      "id": "eJv3AuRv",
+      "name": "C6H6(GT)",
+      "type": "Num",
+      "properties": {
+        "unit": "microg/m3",
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "B0jHEQ3K",
+      "name": "PT08.S5(O3)",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "children": []
+    },
+    {
+      "id": "GYiT2FSQ",
+      "name": "DateTime",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "RbyVGiJs",
+          "name": "Date",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "Cznpc6Te",
+          "name": "Time",
+          "type": "Str",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "2F2XhQ13",
+      "name": "CO Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "uaivv9Z7",
+          "name": "CO(GT)",
+          "type": "Num",
+          "properties": {
+            "unit": "mg/m3",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "OhKlg396",
+          "name": "PT08.S1(CO)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Bxf1SQ9n",
+      "name": "NMHC Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "HJd7uemO",
+          "name": "NMHC(GT)",
+          "type": "Num",
+          "properties": {
+            "unit": "microg/m3",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "iRwMDbNE",
+          "name": "PT08.S2(NMHC)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tzZNMdWr",
+      "name": "NOx Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "s9fP82Qe",
+          "name": "NOx(GT)",
+          "type": "Num",
+          "properties": {
+            "unit": "ppb",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "i14Tw6Pc",
+          "name": "PT08.S3(NOx)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "aIBnmZSI",
+      "name": "NO2 Measurements",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "vyDySJLd",
+          "name": "NO2(GT)",
+          "type": "Num",
+          "properties": {
+            "unit": "microg/m3",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "ONe5yC6q",
+          "name": "PT08.S4(NO2)",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "NMHfJGac",
+      "name": "Environmental Conditions",
+      "type": "Ctn",
+      "properties": {},
+      "children": [
+        {
+          "id": "AoZGyEXP",
+          "name": "T",
+          "type": "Num",
+          "properties": {
+            "unit": "C",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "eTTQBbrd",
+          "name": "RH",
+          "type": "Num",
+          "properties": {
+            "unit": "%",
+            "required": true
+          },
+          "children": []
+        },
+        {
+          "id": "2CCL8oET",
+          "name": "AH",
+          "type": "Num",
+          "properties": {
+            "unit": "g/m3",
+            "required": true
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

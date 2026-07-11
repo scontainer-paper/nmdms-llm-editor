@@ -1,0 +1,294 @@
+{
+  "name": "Cirrhosis Patient Survival Prediction",
+  "description": "Quick smoke-test case. Domain: health and medicine, liver cirrhosis survival prediction.",
+  "fields": [
+    {
+      "id": "PT6ZcpQq",
+      "name": "ID",
+      "type": "Num",
+      "properties": {
+        "required": true
+      },
+      "source_refs": [
+        "col_A"
+      ],
+      "children": []
+    },
+    {
+      "id": "KD4wAEtf",
+      "name": "N_Days",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "unit": "days"
+      },
+      "source_refs": [
+        "col_B"
+      ],
+      "children": []
+    },
+    {
+      "id": "UiFpLwFH",
+      "name": "Status",
+      "type": "Str",
+      "properties": {
+        "required": true,
+        "choice": [
+          "D",
+          "C",
+          "CL"
+        ]
+      },
+      "source_refs": [
+        "col_C"
+      ],
+      "children": []
+    },
+    {
+      "id": "nvkWAccH",
+      "name": "Drug",
+      "type": "Str",
+      "properties": {
+        "required": true,
+        "choice": [
+          "D-penicillamine",
+          "Placebo"
+        ]
+      },
+      "source_refs": [
+        "col_D"
+      ],
+      "children": []
+    },
+    {
+      "id": "KmCA7aHn",
+      "name": "Age",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "unit": "days"
+      },
+      "source_refs": [
+        "col_E"
+      ],
+      "children": []
+    },
+    {
+      "id": "vqpAC2c5",
+      "name": "Sex",
+      "type": "Str",
+      "properties": {
+        "required": true,
+        "choice": [
+          "F",
+          "M"
+        ]
+      },
+      "source_refs": [
+        "col_F"
+      ],
+      "children": []
+    },
+    {
+      "id": "QtNjUyOU",
+      "name": "Stage",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "choice": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source_refs": [
+        "col_T"
+      ],
+      "children": []
+    },
+    {
+      "id": "ELxR4F9n",
+      "name": "Clinical Signs",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "hSp8Xo2l",
+          "name": "Ascites",
+          "type": "Str",
+          "properties": {
+            "required": true,
+            "choice": [
+              "Y",
+              "N"
+            ]
+          },
+          "source_refs": [
+            "col_G"
+          ],
+          "children": []
+        },
+        {
+          "id": "DP0GQcgt",
+          "name": "Hepatomegaly",
+          "type": "Str",
+          "properties": {
+            "required": true,
+            "choice": [
+              "Y",
+              "N"
+            ]
+          },
+          "source_refs": [
+            "col_H"
+          ],
+          "children": []
+        },
+        {
+          "id": "ENHgZuKE",
+          "name": "Spiders",
+          "type": "Str",
+          "properties": {
+            "required": true,
+            "choice": [
+              "Y",
+              "N"
+            ]
+          },
+          "source_refs": [
+            "col_I"
+          ],
+          "children": []
+        },
+        {
+          "id": "Odkgdomo",
+          "name": "Edema",
+          "type": "Str",
+          "properties": {
+            "required": true,
+            "choice": [
+              "Y",
+              "N",
+              "S"
+            ]
+          },
+          "source_refs": [
+            "col_J"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "UMNID2sJ",
+      "name": "Lab Results",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "fX1ih7DE",
+          "name": "Bilirubin",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_K"
+          ],
+          "children": []
+        },
+        {
+          "id": "iO81MmV9",
+          "name": "Cholesterol",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_L"
+          ],
+          "children": []
+        },
+        {
+          "id": "BIXj6gkG",
+          "name": "Albumin",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_M"
+          ],
+          "children": []
+        },
+        {
+          "id": "gpgqKRfk",
+          "name": "Copper",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_N"
+          ],
+          "children": []
+        },
+        {
+          "id": "0rtDd3ux",
+          "name": "Alk_Phos",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_O"
+          ],
+          "children": []
+        },
+        {
+          "id": "h4dWo1Tv",
+          "name": "SGOT",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_P"
+          ],
+          "children": []
+        },
+        {
+          "id": "LhkT33Af",
+          "name": "Tryglicerides",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_Q"
+          ],
+          "children": []
+        },
+        {
+          "id": "6HzrpQwW",
+          "name": "Platelets",
+          "type": "Num",
+          "properties": {},
+          "source_refs": [
+            "col_R"
+          ],
+          "children": []
+        },
+        {
+          "id": "IHbHbZgl",
+          "name": "Prothrombin",
+          "type": "Num",
+          "properties": {
+            "required": true
+          },
+          "source_refs": [
+            "col_S"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

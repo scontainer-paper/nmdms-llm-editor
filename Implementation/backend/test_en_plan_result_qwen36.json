@@ -1,0 +1,1292 @@
+{
+  "workbook_info": {
+    "workbook_name": "test_en.xlsx",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "used_range": "A1:M58",
+        "header_rows": [
+          1
+        ],
+        "data_start_row": 2,
+        "source_refs": [
+          "col_A",
+          "col_B",
+          "col_C",
+          "col_D",
+          "col_E",
+          "col_F",
+          "col_G",
+          "col_H",
+          "col_I",
+          "col_J",
+          "col_K",
+          "col_L",
+          "col_M"
+        ]
+      }
+    ],
+    "source_items": [
+      {
+        "ref": "col_A",
+        "sheet": "Sheet1",
+        "column": "A",
+        "header_cells": [
+          "A1"
+        ],
+        "header_path": [
+          "Material ID"
+        ],
+        "sample_cells": [
+          {
+            "cell": "A2",
+            "value": 1
+          },
+          {
+            "cell": "A3",
+            "value": 2
+          },
+          {
+            "cell": "A4",
+            "value": 3
+          },
+          {
+            "cell": "A5",
+            "value": 4
+          },
+          {
+            "cell": "A6",
+            "value": 5
+          },
+          {
+            "cell": "A7",
+            "value": 6
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 52,
+          "blank": 5,
+          "distinct": 52
+        },
+        "source_range": "Sheet1!A2:A58"
+      },
+      {
+        "ref": "col_B",
+        "sheet": "Sheet1",
+        "column": "B",
+        "header_cells": [
+          "B1"
+        ],
+        "header_path": [
+          "Material abbreviation"
+        ],
+        "sample_cells": [
+          {
+            "cell": "B2",
+            "value": "NaY"
+          },
+          {
+            "cell": "B3",
+            "value": "ZnY"
+          },
+          {
+            "cell": "B4",
+            "value": "HY"
+          },
+          {
+            "cell": "B5",
+            "value": "13X"
+          },
+          {
+            "cell": "B6",
+            "value": "HMOR"
+          },
+          {
+            "cell": "B7",
+            "value": "HZSM-5"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 52,
+          "blank": 5,
+          "distinct": 52
+        },
+        "source_range": "Sheet1!B2:B58"
+      },
+      {
+        "ref": "col_C",
+        "sheet": "Sheet1",
+        "column": "C",
+        "header_cells": [
+          "C1"
+        ],
+        "header_path": [
+          "Material type"
+        ],
+        "sample_cells": [
+          {
+            "cell": "C2",
+            "value": "Y zeolite"
+          },
+          {
+            "cell": "C3",
+            "value": "Y zeolite"
+          },
+          {
+            "cell": "C4",
+            "value": "Y zeolite"
+          },
+          {
+            "cell": "C5",
+            "value": "13X zeolite"
+          },
+          {
+            "cell": "C6",
+            "value": "MOR zeolite"
+          },
+          {
+            "cell": "C7",
+            "value": "ZSM-5 zeolite"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 52,
+          "blank": 5,
+          "distinct": 8
+        },
+        "source_range": "Sheet1!C2:C58"
+      },
+      {
+        "ref": "col_D",
+        "sheet": "Sheet1",
+        "column": "D",
+        "header_cells": [
+          "D1"
+        ],
+        "header_path": [
+          "Topology"
+        ],
+        "sample_cells": [
+          {
+            "cell": "D2",
+            "value": "FAU"
+          },
+          {
+            "cell": "D3",
+            "value": "FAU"
+          },
+          {
+            "cell": "D4",
+            "value": "FAU"
+          },
+          {
+            "cell": "D5",
+            "value": "FAU"
+          },
+          {
+            "cell": "D6",
+            "value": "MOR"
+          },
+          {
+            "cell": "D7",
+            "value": "MFI"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 50,
+          "blank": 7,
+          "distinct": 6
+        },
+        "source_range": "Sheet1!D2:D58"
+      },
+      {
+        "ref": "col_E",
+        "sheet": "Sheet1",
+        "column": "E",
+        "header_cells": [
+          "E1"
+        ],
+        "header_path": [
+          "SiO2/Al2O3"
+        ],
+        "sample_cells": [
+          {
+            "cell": "E2",
+            "value": 5.4
+          },
+          {
+            "cell": "E3",
+            "value": 5.4
+          },
+          {
+            "cell": "E4",
+            "value": 5.4
+          },
+          {
+            "cell": "E5",
+            "value": 2.47
+          },
+          {
+            "cell": "E6",
+            "value": 6.5
+          },
+          {
+            "cell": "E7",
+            "value": 36.9
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 48,
+          "blank": 9,
+          "distinct": 7
+        },
+        "source_range": "Sheet1!E2:E58"
+      },
+      {
+        "ref": "col_F",
+        "sheet": "Sheet1",
+        "column": "F",
+        "header_cells": [
+          "F1"
+        ],
+        "header_path": [
+          "Extra-framework cation"
+        ],
+        "sample_cells": [
+          {
+            "cell": "F2",
+            "value": "Na+"
+          },
+          {
+            "cell": "F3",
+            "value": "Zn2+"
+          },
+          {
+            "cell": "F4",
+            "value": "H+"
+          },
+          {
+            "cell": "F5",
+            "value": "Na+"
+          },
+          {
+            "cell": "F6",
+            "value": "H+"
+          },
+          {
+            "cell": "F7",
+            "value": "H+"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 51,
+          "blank": 6,
+          "distinct": 18
+        },
+        "source_range": "Sheet1!F2:F58"
+      },
+      {
+        "ref": "col_G",
+        "sheet": "Sheet1",
+        "column": "G",
+        "header_cells": [
+          "G1"
+        ],
+        "header_path": [
+          "Cation content wt%"
+        ],
+        "sample_cells": [
+          {
+            "cell": "G2",
+            "value": "Na:9.89"
+          },
+          {
+            "cell": "G3",
+            "value": "Zn:15.25;Na:1.39"
+          },
+          {
+            "cell": "G5",
+            "value": "Na:13.33"
+          },
+          {
+            "cell": "G12",
+            "value": "Zn:1.38"
+          },
+          {
+            "cell": "G16",
+            "value": "Zn:1.70"
+          },
+          {
+            "cell": "G20",
+            "value": "Na:6.19; N:1.56"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 24,
+          "blank": 33,
+          "distinct": 19
+        },
+        "source_range": "Sheet1!G2:G58"
+      },
+      {
+        "ref": "col_H",
+        "sheet": "Sheet1",
+        "column": "H",
+        "header_cells": [
+          "H1"
+        ],
+        "header_path": [
+          "Modifying ligand"
+        ],
+        "sample_cells": [
+          {
+            "cell": "H8",
+            "value": "2-ethylimidazole"
+          },
+          {
+            "cell": "H9",
+            "value": "2-methylimidazole"
+          },
+          {
+            "cell": "H10",
+            "value": "2-ethylimidazole"
+          },
+          {
+            "cell": "H11",
+            "value": "2-propylimidazole"
+          },
+          {
+            "cell": "H13",
+            "value": "2-methylimidazole"
+          },
+          {
+            "cell": "H14",
+            "value": "2-ethylimidazole"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 20,
+          "blank": 37,
+          "distinct": 4
+        },
+        "source_range": "Sheet1!H2:H58"
+      },
+      {
+        "ref": "col_I",
+        "sheet": "Sheet1",
+        "column": "I",
+        "header_cells": [
+          "I1"
+        ],
+        "header_path": [
+          "BET surface area"
+        ],
+        "sample_cells": [
+          {
+            "cell": "I5",
+            "value": 501
+          },
+          {
+            "cell": "I7",
+            "value": 366
+          },
+          {
+            "cell": "I48",
+            "value": "same as 1"
+          },
+          {
+            "cell": "I49",
+            "value": "same as 1"
+          },
+          {
+            "cell": "I50",
+            "value": "same as 19"
+          },
+          {
+            "cell": "I51",
+            "value": "same as 19"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 8,
+          "blank": 49,
+          "distinct": 5
+        },
+        "source_range": "Sheet1!I2:I58"
+      },
+      {
+        "ref": "col_J",
+        "sheet": "Sheet1",
+        "column": "J",
+        "header_cells": [
+          "J1"
+        ],
+        "header_path": [
+          "Micropore area"
+        ],
+        "sample_cells": [
+          {
+            "cell": "J5",
+            "value": 461
+          },
+          {
+            "cell": "J7",
+            "value": 288
+          },
+          {
+            "cell": "J48",
+            "value": "same as 1"
+          },
+          {
+            "cell": "J49",
+            "value": "same as 1"
+          },
+          {
+            "cell": "J50",
+            "value": "same as 19"
+          },
+          {
+            "cell": "J51",
+            "value": "same as 19"
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 10,
+          "blank": 47,
+          "distinct": 7
+        },
+        "source_range": "Sheet1!J2:J58"
+      },
+      {
+        "ref": "col_K",
+        "sheet": "Sheet1",
+        "column": "K",
+        "header_cells": [
+          "K1"
+        ],
+        "header_path": [
+          "Adsorption temperature/K"
+        ],
+        "sample_cells": [
+          {
+            "cell": "K2",
+            "value": 298
+          },
+          {
+            "cell": "K3",
+            "value": 298
+          },
+          {
+            "cell": "K4",
+            "value": 298
+          },
+          {
+            "cell": "K5",
+            "value": 298
+          },
+          {
+            "cell": "K6",
+            "value": 298
+          },
+          {
+            "cell": "K7",
+            "value": 298
+          }
+        ],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 52,
+          "blank": 5,
+          "distinct": 3
+        },
+        "source_range": "Sheet1!K2:K58"
+      },
+      {
+        "ref": "col_L",
+        "sheet": "Sheet1",
+        "column": "L",
+        "header_cells": [
+          "L1"
+        ],
+        "header_path": [
+          "CH4 adsorption curve"
+        ],
+        "sample_cells": [],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 0,
+          "blank": 57,
+          "distinct": 0
+        },
+        "source_range": "Sheet1!L2:L58"
+      },
+      {
+        "ref": "col_M",
+        "sheet": "Sheet1",
+        "column": "M",
+        "header_cells": [
+          "M1"
+        ],
+        "header_path": [
+          "N2 adsorption curve"
+        ],
+        "sample_cells": [],
+        "statistics": {
+          "rows": 57,
+          "non_empty": 0,
+          "blank": 57,
+          "distinct": 0
+        },
+        "source_range": "Sheet1!M2:M58"
+      }
+    ]
+  },
+  "intentions": [
+    {
+      "action": "create",
+      "key": "material_info",
+      "fields": [],
+      "parent": "root",
+      "name": "Material Info",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": []
+    },
+    {
+      "action": "create",
+      "key": "material_id",
+      "fields": [],
+      "parent": "material_info",
+      "name": "Material ID",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_A"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "material_abbreviation",
+      "fields": [],
+      "parent": "material_info",
+      "name": "Material abbreviation",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_B"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "material_type",
+      "fields": [],
+      "parent": "material_info",
+      "name": "Material type",
+      "type": "Str",
+      "properties": {
+        "Choice": [
+          "Y zeolite",
+          "13X zeolite",
+          "MOR zeolite",
+          "ZSM-5 zeolite"
+        ]
+      },
+      "source_refs": [
+        "col_C"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "topology",
+      "fields": [],
+      "parent": "material_info",
+      "name": "Topology",
+      "type": "Str",
+      "properties": {
+        "Choice": [
+          "FAU",
+          "MOR",
+          "MFI"
+        ]
+      },
+      "source_refs": [
+        "col_D"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "composition",
+      "fields": [],
+      "parent": "root",
+      "name": "Composition",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": []
+    },
+    {
+      "action": "create",
+      "key": "sio2_al2o3_ratio",
+      "fields": [],
+      "parent": "composition",
+      "name": "SiO2/Al2O3",
+      "type": "Num",
+      "properties": {},
+      "source_refs": [
+        "col_E"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "extra_framework_cation",
+      "fields": [],
+      "parent": "composition",
+      "name": "Extra-framework cation",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_F"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "cation_content_wt",
+      "fields": [],
+      "parent": "composition",
+      "name": "Cation content wt%",
+      "type": "Str",
+      "properties": {},
+      "source_refs": [
+        "col_G"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "modifying_ligand",
+      "fields": [],
+      "parent": "composition",
+      "name": "Modifying ligand",
+      "type": "Str",
+      "properties": {
+        "Choice": [
+          "2-ethylimidazole",
+          "2-methylimidazole",
+          "2-propylimidazole"
+        ]
+      },
+      "source_refs": [
+        "col_H"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "surface_properties",
+      "fields": [],
+      "parent": "root",
+      "name": "Surface Properties",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": []
+    },
+    {
+      "action": "create",
+      "key": "bet_surface_area",
+      "fields": [],
+      "parent": "surface_properties",
+      "name": "BET surface area",
+      "type": "Num",
+      "properties": {
+        "unit": "m²/g"
+      },
+      "source_refs": [
+        "col_I"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "micropore_area",
+      "fields": [],
+      "parent": "surface_properties",
+      "name": "Micropore area",
+      "type": "Num",
+      "properties": {
+        "unit": "m²/g"
+      },
+      "source_refs": [
+        "col_J"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "adsorption_conditions",
+      "fields": [],
+      "parent": "root",
+      "name": "Adsorption Conditions",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": []
+    },
+    {
+      "action": "create",
+      "key": "adsorption_temperature",
+      "fields": [],
+      "parent": "adsorption_conditions",
+      "name": "Adsorption temperature",
+      "type": "Num",
+      "properties": {
+        "unit": "K"
+      },
+      "source_refs": [
+        "col_K"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "data_files",
+      "fields": [],
+      "parent": "root",
+      "name": "Data Files",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": []
+    },
+    {
+      "action": "create",
+      "key": "ch4_adsorption_curve",
+      "fields": [],
+      "parent": "data_files",
+      "name": "CH4 adsorption curve",
+      "type": "Str",
+      "properties": {
+        "file": true
+      },
+      "source_refs": [
+        "col_L"
+      ]
+    },
+    {
+      "action": "create",
+      "key": "n2_adsorption_curve",
+      "fields": [],
+      "parent": "data_files",
+      "name": "N2 adsorption curve",
+      "type": "Str",
+      "properties": {
+        "file": true
+      },
+      "source_refs": [
+        "col_M"
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "seq": 1,
+      "action": "Create",
+      "fieldId": "KYsbCwOb",
+      "fieldName": "Material Info",
+      "fieldPath": "Material Info",
+      "fieldType": "Ctn",
+      "parentId": "root",
+      "parentName": "Root",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(KYsbCwOb): parent Root; name \"Material Info\"; type Ctn",
+      "sourceRefs": []
+    },
+    {
+      "seq": 2,
+      "action": "Create",
+      "fieldId": "UcVRxJE6",
+      "fieldName": "Material ID",
+      "fieldPath": "Material Info / Material ID",
+      "fieldType": "Str",
+      "parentId": "KYsbCwOb",
+      "parentName": "Material Info",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(UcVRxJE6): parent Material Info; name \"Material ID\"; type Str",
+      "sourceRefs": [
+        "col_A"
+      ]
+    },
+    {
+      "seq": 3,
+      "action": "Create",
+      "fieldId": "1Md8eqhe",
+      "fieldName": "Material abbreviation",
+      "fieldPath": "Material Info / Material abbreviation",
+      "fieldType": "Str",
+      "parentId": "KYsbCwOb",
+      "parentName": "Material Info",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(1Md8eqhe): parent Material Info; name \"Material abbreviation\"; type Str",
+      "sourceRefs": [
+        "col_B"
+      ]
+    },
+    {
+      "seq": 4,
+      "action": "Create",
+      "fieldId": "eYYQ3WP2",
+      "fieldName": "Material type",
+      "fieldPath": "Material Info / Material type",
+      "fieldType": "Str",
+      "parentId": "KYsbCwOb",
+      "parentName": "Material Info",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "Choice"
+      ],
+      "detail": null,
+      "expression": "Create(eYYQ3WP2): parent Material Info; name \"Material type\"; type Str",
+      "sourceRefs": [
+        "col_C"
+      ]
+    },
+    {
+      "seq": 5,
+      "action": "Create",
+      "fieldId": "1T2QRCGX",
+      "fieldName": "Topology",
+      "fieldPath": "Material Info / Topology",
+      "fieldType": "Str",
+      "parentId": "KYsbCwOb",
+      "parentName": "Material Info",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "Choice"
+      ],
+      "detail": null,
+      "expression": "Create(1T2QRCGX): parent Material Info; name \"Topology\"; type Str",
+      "sourceRefs": [
+        "col_D"
+      ]
+    },
+    {
+      "seq": 6,
+      "action": "Create",
+      "fieldId": "p7nS4nBT",
+      "fieldName": "Composition",
+      "fieldPath": "Composition",
+      "fieldType": "Ctn",
+      "parentId": "root",
+      "parentName": "Root",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(p7nS4nBT): parent Root; name \"Composition\"; type Ctn",
+      "sourceRefs": []
+    },
+    {
+      "seq": 7,
+      "action": "Create",
+      "fieldId": "wUdW3ZtA",
+      "fieldName": "SiO2/Al2O3",
+      "fieldPath": "Composition / SiO2/Al2O3",
+      "fieldType": "Num",
+      "parentId": "p7nS4nBT",
+      "parentName": "Composition",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(wUdW3ZtA): parent Composition; name \"SiO2/Al2O3\"; type Num",
+      "sourceRefs": [
+        "col_E"
+      ]
+    },
+    {
+      "seq": 8,
+      "action": "Create",
+      "fieldId": "rGTBn8nY",
+      "fieldName": "Extra-framework cation",
+      "fieldPath": "Composition / Extra-framework cation",
+      "fieldType": "Str",
+      "parentId": "p7nS4nBT",
+      "parentName": "Composition",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(rGTBn8nY): parent Composition; name \"Extra-framework cation\"; type Str",
+      "sourceRefs": [
+        "col_F"
+      ]
+    },
+    {
+      "seq": 9,
+      "action": "Create",
+      "fieldId": "OzU4c8vT",
+      "fieldName": "Cation content wt%",
+      "fieldPath": "Composition / Cation content wt%",
+      "fieldType": "Str",
+      "parentId": "p7nS4nBT",
+      "parentName": "Composition",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(OzU4c8vT): parent Composition; name \"Cation content wt%\"; type Str",
+      "sourceRefs": [
+        "col_G"
+      ]
+    },
+    {
+      "seq": 10,
+      "action": "Create",
+      "fieldId": "N58k3TRR",
+      "fieldName": "Modifying ligand",
+      "fieldPath": "Composition / Modifying ligand",
+      "fieldType": "Str",
+      "parentId": "p7nS4nBT",
+      "parentName": "Composition",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "Choice"
+      ],
+      "detail": null,
+      "expression": "Create(N58k3TRR): parent Composition; name \"Modifying ligand\"; type Str",
+      "sourceRefs": [
+        "col_H"
+      ]
+    },
+    {
+      "seq": 11,
+      "action": "Create",
+      "fieldId": "pb40mM8q",
+      "fieldName": "Surface Properties",
+      "fieldPath": "Surface Properties",
+      "fieldType": "Ctn",
+      "parentId": "root",
+      "parentName": "Root",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(pb40mM8q): parent Root; name \"Surface Properties\"; type Ctn",
+      "sourceRefs": []
+    },
+    {
+      "seq": 12,
+      "action": "Create",
+      "fieldId": "4W00uwZj",
+      "fieldName": "BET surface area",
+      "fieldPath": "Surface Properties / BET surface area",
+      "fieldType": "Num",
+      "parentId": "pb40mM8q",
+      "parentName": "Surface Properties",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "unit"
+      ],
+      "detail": null,
+      "expression": "Create(4W00uwZj): parent Surface Properties; name \"BET surface area\"; type Num",
+      "sourceRefs": [
+        "col_I"
+      ]
+    },
+    {
+      "seq": 13,
+      "action": "Create",
+      "fieldId": "KBusZo7p",
+      "fieldName": "Micropore area",
+      "fieldPath": "Surface Properties / Micropore area",
+      "fieldType": "Num",
+      "parentId": "pb40mM8q",
+      "parentName": "Surface Properties",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "unit"
+      ],
+      "detail": null,
+      "expression": "Create(KBusZo7p): parent Surface Properties; name \"Micropore area\"; type Num",
+      "sourceRefs": [
+        "col_J"
+      ]
+    },
+    {
+      "seq": 14,
+      "action": "Create",
+      "fieldId": "froQqQyv",
+      "fieldName": "Adsorption Conditions",
+      "fieldPath": "Adsorption Conditions",
+      "fieldType": "Ctn",
+      "parentId": "root",
+      "parentName": "Root",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(froQqQyv): parent Root; name \"Adsorption Conditions\"; type Ctn",
+      "sourceRefs": []
+    },
+    {
+      "seq": 15,
+      "action": "Create",
+      "fieldId": "Eg6qrVev",
+      "fieldName": "Adsorption temperature",
+      "fieldPath": "Adsorption Conditions / Adsorption temperature",
+      "fieldType": "Num",
+      "parentId": "froQqQyv",
+      "parentName": "Adsorption Conditions",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "unit"
+      ],
+      "detail": null,
+      "expression": "Create(Eg6qrVev): parent Adsorption Conditions; name \"Adsorption temperature\"; type Num",
+      "sourceRefs": [
+        "col_K"
+      ]
+    },
+    {
+      "seq": 16,
+      "action": "Create",
+      "fieldId": "CoiIVMSQ",
+      "fieldName": "Data Files",
+      "fieldPath": "Data Files",
+      "fieldType": "Ctn",
+      "parentId": "root",
+      "parentName": "Root",
+      "from": null,
+      "to": null,
+      "propertyKeys": [],
+      "detail": null,
+      "expression": "Create(CoiIVMSQ): parent Root; name \"Data Files\"; type Ctn",
+      "sourceRefs": []
+    },
+    {
+      "seq": 17,
+      "action": "Create",
+      "fieldId": "PpyXNyrF",
+      "fieldName": "CH4 adsorption curve",
+      "fieldPath": "Data Files / CH4 adsorption curve",
+      "fieldType": "File",
+      "parentId": "CoiIVMSQ",
+      "parentName": "Data Files",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "file"
+      ],
+      "detail": null,
+      "expression": "Create(PpyXNyrF): parent Data Files; name \"CH4 adsorption curve\"; type File",
+      "sourceRefs": [
+        "col_L"
+      ]
+    },
+    {
+      "seq": 18,
+      "action": "Create",
+      "fieldId": "2D6lZEbl",
+      "fieldName": "N2 adsorption curve",
+      "fieldPath": "Data Files / N2 adsorption curve",
+      "fieldType": "File",
+      "parentId": "CoiIVMSQ",
+      "parentName": "Data Files",
+      "from": null,
+      "to": null,
+      "propertyKeys": [
+        "file"
+      ],
+      "detail": null,
+      "expression": "Create(2D6lZEbl): parent Data Files; name \"N2 adsorption curve\"; type File",
+      "sourceRefs": [
+        "col_M"
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "draft_template": {
+    "name": "Zeolite methane adsorption template",
+    "description": "Template for zeolite and MOF adsorbents, cation modification, ligand modification, surface area, micropore area, adsorption temperature, and adsorption curve attachments.",
+    "fields": [
+      {
+        "id": "KYsbCwOb",
+        "name": "Material Info",
+        "type": "Ctn",
+        "properties": {},
+        "children": [
+          {
+            "id": "UcVRxJE6",
+            "name": "Material ID",
+            "type": "Str",
+            "properties": {},
+            "children": []
+          },
+          {
+            "id": "1Md8eqhe",
+            "name": "Material abbreviation",
+            "type": "Str",
+            "properties": {},
+            "children": []
+          },
+          {
+            "id": "eYYQ3WP2",
+            "name": "Material type",
+            "type": "Str",
+            "properties": {
+              "choice": [
+                "Y zeolite",
+                "13X zeolite",
+                "MOR zeolite",
+                "ZSM-5 zeolite"
+              ]
+            },
+            "children": []
+          },
+          {
+            "id": "1T2QRCGX",
+            "name": "Topology",
+            "type": "Str",
+            "properties": {
+              "choice": [
+                "FAU",
+                "MOR",
+                "MFI"
+              ]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "p7nS4nBT",
+        "name": "Composition",
+        "type": "Ctn",
+        "properties": {},
+        "children": [
+          {
+            "id": "wUdW3ZtA",
+            "name": "SiO2/Al2O3",
+            "type": "Num",
+            "properties": {},
+            "children": []
+          },
+          {
+            "id": "rGTBn8nY",
+            "name": "Extra-framework cation",
+            "type": "Str",
+            "properties": {},
+            "children": []
+          },
+          {
+            "id": "OzU4c8vT",
+            "name": "Cation content wt%",
+            "type": "Str",
+            "properties": {},
+            "children": []
+          },
+          {
+            "id": "N58k3TRR",
+            "name": "Modifying ligand",
+            "type": "Str",
+            "properties": {
+              "choice": [
+                "2-ethylimidazole",
+                "2-methylimidazole",
+                "2-propylimidazole"
+              ]
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "pb40mM8q",
+        "name": "Surface Properties",
+        "type": "Ctn",
+        "properties": {},
+        "children": [
+          {
+            "id": "4W00uwZj",
+            "name": "BET surface area",
+            "type": "Num",
+            "properties": {
+              "unit": "m²/g"
+            },
+            "children": []
+          },
+          {
+            "id": "KBusZo7p",
+            "name": "Micropore area",
+            "type": "Num",
+            "properties": {
+              "unit": "m²/g"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "froQqQyv",
+        "name": "Adsorption Conditions",
+        "type": "Ctn",
+        "properties": {},
+        "children": [
+          {
+            "id": "Eg6qrVev",
+            "name": "Adsorption temperature",
+            "type": "Num",
+            "properties": {
+              "unit": "K"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "CoiIVMSQ",
+        "name": "Data Files",
+        "type": "Ctn",
+        "properties": {},
+        "children": [
+          {
+            "id": "PpyXNyrF",
+            "name": "CH4 adsorption curve",
+            "type": "File",
+            "properties": {
+              "file": true
+            },
+            "children": []
+          },
+          {
+            "id": "2D6lZEbl",
+            "name": "N2 adsorption curve",
+            "type": "File",
+            "properties": {
+              "file": true
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "executable": true,
+  "revised": false
+}

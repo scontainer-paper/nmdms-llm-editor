@@ -1,0 +1,132 @@
+{
+  "name": "Concrete Compressive Strength",
+  "description": "Quick smoke-test case converted from the official UCI Concrete_Data.xls workbook to xlsx. Domain: materials engineering, concrete mixture design.",
+  "fields": [
+    {
+      "id": "q8nE2C7j",
+      "name": "Age",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "unit": "day"
+      },
+      "source_refs": [
+        "col_H"
+      ],
+      "children": []
+    },
+    {
+      "id": "Pq80GveL",
+      "name": "Concrete compressive strength",
+      "type": "Num",
+      "properties": {
+        "required": true,
+        "unit": "MPa"
+      },
+      "source_refs": [
+        "col_I"
+      ],
+      "children": []
+    },
+    {
+      "id": "1bxsiurk",
+      "name": "Mixture Composition",
+      "type": "Ctn",
+      "properties": {},
+      "source_refs": [],
+      "children": [
+        {
+          "id": "eUXiVwbB",
+          "name": "Cement (component 1)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_A"
+          ],
+          "children": []
+        },
+        {
+          "id": "aqMkIpQO",
+          "name": "Blast Furnace Slag (component 2)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_B"
+          ],
+          "children": []
+        },
+        {
+          "id": "yEUCSldy",
+          "name": "Fly Ash (component 3)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_C"
+          ],
+          "children": []
+        },
+        {
+          "id": "6piX7Tt4",
+          "name": "Water (component 4)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_D"
+          ],
+          "children": []
+        },
+        {
+          "id": "FoBTa5rL",
+          "name": "Superplasticizer (component 5)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_E"
+          ],
+          "children": []
+        },
+        {
+          "id": "b5LExy3d",
+          "name": "Coarse Aggregate (component 6)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_F"
+          ],
+          "children": []
+        },
+        {
+          "id": "qb0IBe2Y",
+          "name": "Fine Aggregate (component 7)",
+          "type": "Num",
+          "properties": {
+            "required": true,
+            "unit": "kg/m^3"
+          },
+          "source_refs": [
+            "col_G"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}
